@@ -1,0 +1,9 @@
+{
+  "name": "thuonglethi346-hub/lyria4-org",
+  "description": "Lyria 4 AI music generator metadata for Packagist indexing.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://www.lyria4.org/",
+  "authors": [{"name": "Lyria 4"}],
+  "require": {}
+}
